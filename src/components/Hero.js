@@ -1,6 +1,6 @@
 import React from 'react'; // Import React library
 import './Hero.css'; // Import CSS for styling
-import profileImg from '../assets/profile.jpg'; // Import profile image
+import profileImg from '../assets/j_circle-modified.png'; // Import profile image
 
 const Hero = () => { // Define Hero functional component
   return (
@@ -9,7 +9,7 @@ const Hero = () => { // Define Hero functional component
         <img src={profileImg} alt="Profile" className="profile-pic" /> {/* Profile image */}
       </div>
       <div className="hero-right"> {/* Right side of hero section */}
-        <h1 className="name">Pranav Malvi</h1> {/* Name/title */}
+        <h1 className="name">Janhavi Joshi</h1> {/* Name/title */}
         <p className="about">
           {/* About/description text */}
           Energetic and ambitious student pursuing a B.Tech degree with a passion for Information Technology. Demonstrated proficiency in

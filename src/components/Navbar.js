@@ -16,4 +16,4 @@ const Navbar = ({ setActiveSection }) => { // Define Navbar component, receive s
   );
 };
 
-export default Navbar; //
+export default Navbar; // 

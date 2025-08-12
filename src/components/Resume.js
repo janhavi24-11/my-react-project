@@ -1,6 +1,6 @@
 import React from 'react';
 import './Resume.css';
-import resumePDF from '../assets/Pranav_Malvi_TY2026.pdf';
+import resumePDF from '../assets/Janhavi_Joshi_cv.pdf';
 
 const Resume = () => {
   return (

@@ -8,7 +8,7 @@
   font-family: 'DotGothic16', monospace; /* Font style */
 }
 
-.hero-left { /* Left side of hero section */
+.hero-left { /* Left side of hero section */ 
   flex: 1; /* Take up 1 part of flex space */
   display: flex; /* Use flexbox */
   justify-content: center; /* Center horizontally */
